@@ -1,0 +1,22 @@
+name: Bug / skill misbehavior
+description: A skill or agent triggered wrongly, produced a bad output, or failed its own quality bar
+labels: ["bug"]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Which skill or agent?
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you asked, what it did, what you expected. Sanitize anything confidential.
+    validations:
+      required: true
+  - type: input
+    id: surface
+    attributes:
+      label: Where were you running it?
+      placeholder: Claude Code x.y / Claude Desktop / Cowork

@@ -1,0 +1,20 @@
+{
+  "name": "10x-pm",
+  "version": "0.1.0",
+  "description": "The open-source AI toolkit for product managers. 13 skills and 3 red-team agents covering the full PM workflow: PRDs, prioritization, discovery, metrics, launches, and the hard conversations in between.",
+  "author": {
+    "name": "Raman Bamba"
+  },
+  "homepage": "https://github.com/ramanbamba/10x-pm",
+  "repository": "https://github.com/ramanbamba/10x-pm",
+  "license": "MIT",
+  "keywords": [
+    "product-management",
+    "pm",
+    "prd",
+    "prioritization",
+    "roadmap",
+    "discovery",
+    "claude-skills"
+  ]
+}

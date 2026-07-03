@@ -1,0 +1,13 @@
+{
+  "name": "10x-pm-marketplace",
+  "owner": {
+    "name": "Raman Bamba"
+  },
+  "plugins": [
+    {
+      "name": "10x-pm",
+      "source": "./",
+      "description": "The open-source AI toolkit for product managers. 13 skills and 3 red-team agents covering the full PM workflow."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+name: Skill proposal
+description: Propose a new skill or agent for the toolkit
+title: "[skill] "
+labels: ["skill-proposal"]
+body:
+  - type: input
+    id: workflow
+    attributes:
+      label: What PM workflow does this cover?
+      placeholder: e.g., pricing-change analysis, board deck prep
+    validations:
+      required: true
+  - type: textarea
+    id: judgment
+    attributes:
+      label: What judgment would it encode?
+      description: The questions it should ask first, and the failure modes its quality bar should catch. This is the bar for acceptance — templates alone get declined.
+      placeholder: |
+        Asks first: ...
+        Refuses to ship: ...
+    validations:
+      required: true
+  - type: textarea
+    id: trigger
+    attributes:
+      label: What would a PM say to trigger it?
+      placeholder: '"analyze this price change", "prep my board slide on..."'
+    validations:
+      required: true
+  - type: dropdown
+    id: build
+    attributes:
+      label: Would you build it yourself with guidance?
+      options:
+        - Yes, I'd open the PR
+        - No, proposing only
+    validations:
+      required: true
